@@ -140,9 +140,9 @@
         "started_at": 1795895262
     },
     "ACE": {
-        "is_live": true,
-        "message_id": "1576369752064921833",
-        "started_at": 1795906124
+        "is_live": false,
+        "message_id": null,
+        "started_at": 0
     },
     "GOKU": {
         "is_live": false,
