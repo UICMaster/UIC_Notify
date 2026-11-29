@@ -20,9 +20,9 @@
         "started_at": 0
     },
     "UIC": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1576627650426830960",
+        "started_at": 1795967505
     },
     "KEYGASZA": {
         "is_live": false,
@@ -140,9 +140,9 @@
         "started_at": 0
     },
     "ACE": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1576627646693908682",
+        "started_at": 1795967671
     },
     "GOKU": {
         "is_live": false,
