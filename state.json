@@ -20,9 +20,9 @@
         "started_at": 0
     },
     "UIC": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1579179450543906867",
+        "started_at": 1796575844
     },
     "KEYGASZA": {
         "is_live": false,
@@ -60,9 +60,9 @@
         "started_at": 0
     },
     "FOXYTEX": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1579179452934652097",
+        "started_at": 1796575832
     },
     "KUROKO": {
         "is_live": false,
