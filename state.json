@@ -10,9 +10,9 @@
         "started_at": 0
     },
     "RACIALLE": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1580296865818222805",
+        "started_at": 1796842483
     },
     "RAYANDO": {
         "is_live": false,
