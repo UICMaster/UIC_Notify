@@ -150,8 +150,8 @@
         "started_at": 0
     },
     "CORUSSION": {
-        "is_live": true,
-        "message_id": "1580250282246541393",
-        "started_at": 1796831168
+        "is_live": false,
+        "message_id": null,
+        "started_at": 0
     }
 }
