@@ -70,9 +70,9 @@
         "started_at": 0
     },
     "FROZENHANDS": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1580670616694952078",
+        "started_at": 1796931505
     },
     "SLEVIN": {
         "is_live": false,
