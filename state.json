@@ -5,9 +5,9 @@
         "started_at": 0
     },
     "UIC_TV": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1581292175323304057",
+        "started_at": 1797079550
     },
     "RACIALLE": {
         "is_live": false,
@@ -60,9 +60,9 @@
         "started_at": 0
     },
     "FOXYTEX": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1581292178716758107",
+        "started_at": 1797079592
     },
     "KUROKO": {
         "is_live": false,
