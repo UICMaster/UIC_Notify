@@ -30,9 +30,9 @@
         "started_at": 0
     },
     "SPEEDY": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1583179567110291509",
+        "started_at": 1797529792
     },
     "GALLA": {
         "is_live": false,
