@@ -105,9 +105,9 @@
         "started_at": 0
     },
     "XAVER": {
-        "is_live": false,
-        "message_id": null,
-        "started_at": 0
+        "is_live": true,
+        "message_id": "1583119180712902801",
+        "started_at": 1797515375
     },
     "MAKZKOVICH": {
         "is_live": false,
