@@ -5,9 +5,9 @@
         "started_at": 0
     },
     "UIC_TV": {
-        "is_live": true,
-        "message_id": "1583529429366349918",
-        "started_at": 1797613034
+        "is_live": false,
+        "message_id": null,
+        "started_at": 0
     },
     "RACIALLE": {
         "is_live": false,
