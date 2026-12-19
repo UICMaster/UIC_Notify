@@ -110,9 +110,9 @@
         "started_at": 1797688779
     },
     "MAKZKOVICH": {
-        "is_live": true,
-        "message_id": "1583947143469727836",
-        "started_at": 1797712574
+        "is_live": false,
+        "message_id": null,
+        "started_at": 0
     },
     "LANZUS": {
         "is_live": false,
