@@ -130,9 +130,9 @@
         "started_at": 0
     },
     "PRAY": {
-        "is_live": true,
-        "message_id": "1584284415331270867",
-        "started_at": 1797793069
+        "is_live": false,
+        "message_id": null,
+        "started_at": 0
     },
     "BISSIBOY": {
         "is_live": false,
